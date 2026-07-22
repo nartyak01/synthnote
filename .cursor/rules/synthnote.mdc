@@ -1,0 +1,9 @@
+---
+description: Synthnote personal repo — always follow rule pack
+alwaysApply: true
+---
+
+Đọc và tuân theo `rule/v0/AGENTS.md` trước mọi thay đổi code.
+Đọc thêm module rule trong `rule/v0/` theo task (frontend, backend, pipeline, agents, database, storage-auth, deploy).
+Luôn tuân `rule/v0/DO_NOT.md`. Không đoán API — dùng `rule/v0/backend.md` hoặc Swagger `/docs`.
+Stack: `docs/STACK.md`. Schema: `docs/SCHEMA.md`.
